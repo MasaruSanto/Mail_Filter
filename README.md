@@ -75,8 +75,8 @@ Next.js ダッシュボード
 | レイヤー | 技術 |
 |---|---|
 | バックエンド | Python / FastAPI / LangChain / APScheduler |
-| LLM | LM Studio (`openai/gpt-oss-20b`) ローカル推論、または OpenAI API（設定で切替可） |
-| データベース | SQLite (`priority.db`) / SQLAlchemy 2.0 / WAL モード |
+| LLM | LM Studio  ローカル推論、または OpenAI API（設定で切替可） |
+| データベース | SQLite  / SQLAlchemy 2.0 / WAL モード |
 | Gmail / 連絡先 連携 | Google Gmail API v1 / People API / Calendar API / OAuth2 |
 | 音声入力 | faster-whisper（ローカル音声認識） |
 | 通知 | Slack SDK（要返信メール検出時の通知） |
